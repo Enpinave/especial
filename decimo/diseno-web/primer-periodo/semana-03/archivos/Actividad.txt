@@ -1,0 +1,455 @@
+```php
+<?php
+
+require_once __DIR__ . "/../../../../includes/header.php";
+require_once __DIR__ . "/../../../../includes/nav.php";
+
+?>
+
+<main>
+
+    <div class="contenedor">
+
+
+        <!-- ==========================================
+             ENCABEZADO
+        =========================================== -->
+
+        <section class="pagina-grado">
+
+            <h2>Semana 3</h2>
+
+            <p>
+                Diseño Web - Décimo
+            </p>
+
+            <p class="horas">
+                <strong>Primer Periodo</strong>
+            </p>
+
+        </section>
+
+
+        <!-- ==========================================
+             CONTENIDO
+        =========================================== -->
+
+        <section class="informacion">
+
+            <h2>📚 Contenido</h2>
+
+            <h3>¿Qué es el desarrollo web?</h3>
+
+            <p>
+                El desarrollo web comprende el conjunto
+                de tecnologías y procesos utilizados para
+                crear sitios y aplicaciones que funcionan
+                mediante un navegador.
+            </p>
+
+
+            <h3>Frontend</h3>
+
+            <p>
+                El <strong>frontend</strong> corresponde
+                a la parte de un sitio web con la que
+                interactúa directamente el usuario.
+            </p>
+
+            <p>
+                Durante este curso trabajaremos principalmente
+                con:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>HTML</strong> — estructura
+                    y contenido.
+                </li>
+
+                <li>
+                    <strong>CSS</strong> — presentación
+                    y diseño.
+                </li>
+
+                <li>
+                    <strong>JavaScript</strong> —
+                    comportamiento e interacción.
+                </li>
+
+            </ul>
+
+
+            <h3>Backend</h3>
+
+            <p>
+                El <strong>backend</strong> corresponde
+                a los procesos que ocurren en el servidor
+                y que normalmente no son visibles
+                directamente para el usuario.
+            </p>
+
+            <p>
+                Más adelante trabajaremos con:
+            </p>
+
+            <ul>
+
+                <li>
+                    PHP
+                </li>
+
+                <li>
+                    MySQL
+                </li>
+
+                <li>
+                    XAMPP
+                </li>
+
+            </ul>
+
+
+            <h3>Frontend y Backend</h3>
+
+            <pre>
+                DESARROLLO WEB
+                       │
+              ┌────────┴────────┐
+              │                 │
+           FRONTEND          BACKEND
+              │                 │
+        HTML / CSS / JS      PHP / MySQL
+              │                 │
+        Navegador             Servidor
+            </pre>
+
+
+            <p>
+                En este periodo nos concentraremos
+                principalmente en HTML y en los
+                fundamentos del frontend.
+            </p>
+
+        </section>
+
+
+        <!-- ==========================================
+             MATERIAL DE APOYO
+        =========================================== -->
+
+        <section class="informacion">
+
+            <h2>📖 Material de apoyo</h2>
+
+            <h3>Las tres tecnologías básicas del frontend</h3>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Tecnología</th>
+                        <th>Función</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>HTML</td>
+                        <td>
+                            Estructura el contenido.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>
+                            Define la presentación visual.
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>
+                            Permite agregar comportamiento
+                            e interacción.
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+
+            <h3>Ejemplo</h3>
+
+            <p>
+                Podemos imaginar una página web como
+                una casa:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>HTML:</strong>
+                    estructura de la casa.
+                </li>
+
+                <li>
+                    <strong>CSS:</strong>
+                    colores, decoración y apariencia.
+                </li>
+
+                <li>
+                    <strong>JavaScript:</strong>
+                    elementos que reaccionan
+                    a las acciones del usuario.
+                </li>
+
+            </ul>
+
+
+            <h3>Recuerde</h3>
+
+            <p>
+                El navegador interpreta principalmente
+                los archivos HTML, CSS y JavaScript
+                para presentar el frontend al usuario.
+            </p>
+
+            <p>
+                El servidor se encarga de procesar
+                las solicitudes relacionadas con
+                el backend.
+            </p>
+
+        </section>
+
+
+        <!-- ==========================================
+             ACTIVIDAD
+        =========================================== -->
+
+        <section class="informacion">
+
+            <h2>🛠️ Actividad</h2>
+
+            <h3>Reto: Mi primera página frontend</h3>
+
+            <p>
+                Construya una página web personal
+                utilizando HTML.
+            </p>
+
+            <h3>La página debe contener</h3>
+
+            <ul>
+
+                <li>
+                    Un <strong>header</strong>.
+                </li>
+
+                <li>
+                    Un <strong>nav</strong>.
+                </li>
+
+                <li>
+                    Un <strong>main</strong>.
+                </li>
+
+                <li>
+                    Una <strong>section</strong>.
+                </li>
+
+                <li>
+                    Un <strong>article</strong>.
+                </li>
+
+                <li>
+                    Un <strong>aside</strong>.
+                </li>
+
+                <li>
+                    Un <strong>footer</strong>.
+                </li>
+
+            </ul>
+
+
+            <h3>Contenido</h3>
+
+            <p>
+                La página debe presentar información
+                sobre el estudiante, por ejemplo:
+            </p>
+
+            <ul>
+
+                <li>
+                    Nombre.
+                </li>
+
+                <li>
+                    Curso.
+                </li>
+
+                <li>
+                    Hobbies o intereses.
+                </li>
+
+                <li>
+                    Qué espera aprender en Diseño Web.
+                </li>
+
+            </ul>
+
+
+            <h3>Pregunta de reflexión</h3>
+
+            <p>
+                Al finalizar la actividad responda:
+            </p>
+
+            <blockquote>
+
+                ¿Por qué HTML forma parte del frontend?
+
+            </blockquote>
+
+
+            <h3>Condiciones</h3>
+
+            <ul>
+
+                <li>
+                    Utilizar HTML5.
+                </li>
+
+                <li>
+                    Utilizar elementos semánticos.
+                </li>
+
+                <li>
+                    No utilizar CSS todavía.
+                </li>
+
+                <li>
+                    No utilizar JavaScript.
+                </li>
+
+                <li>
+                    Guardar el archivo como
+                    <strong>index.html</strong>.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ==========================================
+             ENTREGA
+        =========================================== -->
+
+        <section class="informacion">
+
+            <h2>📤 Entrega</h2>
+
+            <p>
+                Compruebe que el archivo funciona
+                correctamente en el navegador.
+            </p>
+
+            <p>
+                Debe entregar:
+            </p>
+
+            <ul>
+
+                <li>
+                    <strong>index.html</strong>
+                </li>
+
+            </ul>
+
+
+            <form
+                action="/especial/upload.php"
+                method="post"
+                enctype="multipart/form-data"
+            >
+
+                <label for="nombre">
+                    Nombre del estudiante
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    name="nombre"
+                    required
+                    placeholder="Escriba su nombre completo"
+                >
+
+
+                <label for="archivo">
+                    Seleccione el archivo
+                </label>
+
+                <input
+                    type="file"
+                    id="archivo"
+                    name="archivo"
+                    required
+                    accept=".html"
+                >
+
+
+                <input
+                    type="hidden"
+                    name="grado"
+                    value="decimo"
+                >
+
+                <input
+                    type="hidden"
+                    name="asignatura"
+                    value="diseno-web"
+                >
+
+                <input
+                    type="hidden"
+                    name="periodo"
+                    value="primer-periodo"
+                >
+
+                <input
+                    type="hidden"
+                    name="semana"
+                    value="semana-03"
+                >
+
+
+                <button type="submit">
+                    📤 Subir actividad
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </div>
+
+</main>
+
+
+<?php
+
+require_once __DIR__ . "/../../../../includes/footer.php";
+
+?>
